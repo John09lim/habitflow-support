@@ -181,22 +181,19 @@ export default function App() {
             style={{
               width: "80px",
               height: "80px",
-              borderRadius: "20px",
-              overflow: "hidden",
               margin: "0 auto 24px",
-              boxShadow: "0 6px 24px rgba(0,0,0,0.4)",
-              flexShrink: 0,
+              filter: "drop-shadow(0 6px 16px rgba(0,0,0,0.45))",
             }}
           >
             <img
               src="/app-icon.png"
               alt="HabitFlow App Icon"
               style={{
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
+                width: "80px",
+                height: "80px",
                 display: "block",
                 border: "none",
+                clipPath: "inset(0 round 22px)",
               }}
             />
           </div>
