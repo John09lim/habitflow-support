@@ -177,33 +177,19 @@ export default function App() {
         }}
       >
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <div
+          <img
+            src="/app-icon.png"
+            alt="HabitFlow App Icon"
             style={{
               width: "80px",
               height: "80px",
               borderRadius: "18px",
-              background: "#1F4332",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
+              display: "block",
               margin: "0 auto 24px",
-              boxShadow: "0 4px 20px rgba(0,0,0,0.3)",
-              border: "2px solid rgba(255,255,255,0.1)",
+              boxShadow: "0 4px 20px rgba(0,0,0,0.35)",
+              border: "none",
             }}
-          >
-            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="flameGrad" x1="22" y1="4" x2="22" y2="42" gradientUnits="userSpaceOnUse">
-                  <stop offset="0%" stopColor="#F4A030" />
-                  <stop offset="100%" stopColor="#E05A1E" />
-                </linearGradient>
-              </defs>
-              <path
-                d="M22 4C22 4 14 14 14 22C14 26.4 17.6 30 22 30C26.4 30 30 26.4 30 22C30 18 26 14 24 10C24 10 28 16 24 20C23.2 16.4 20 13.6 20 13.6C20 13.6 22 22 18 24C18 20.8 16 18.4 16 16C14.4 18 14 20 14 22C14 27.5 17.5 40 22 40C26.5 40 30 27.5 30 22C30 14 22 4 22 4Z"
-                fill="url(#flameGrad)"
-              />
-            </svg>
-          </div>
+          />
           <h1
             style={{
               fontFamily: "'Inter', sans-serif",
