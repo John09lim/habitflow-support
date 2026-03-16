@@ -1,0 +1,122 @@
+Build a clean, professional support page for my iOS app called 
+HabitFlow. This is a habit tracking and wellness app available 
+on the App Store.
+
+EXACT BRAND COLORS (from official app design):
+- Primary Background: #2D5A3D (deep forest green)
+- Dark Accent: #1F4332 (app icon dark green)
+- Header Text: #F0EAD6 (warm cream/off-white)
+- CTA Button: #E05A1E (deep orange - matches flame icon)
+- CTA Button Hover: #F4A030 (amber orange - matches flame gradient)
+- Page Background: #FFFFFF (white)
+- Body Text: #1A1A1A (charcoal black)
+- Font: Inter (Google Fonts)
+
+APP BRANDING:
+- App Name: HabitFlow
+- App Icon: Dark green background (#1F4332) with an orange 
+  flame icon (gradient from #E05A1E to #F4A030)
+- Tagline: "Build habits. Transform your life."
+
+DESIGN REQUIREMENTS:
+- Modern minimal design
+- Fully mobile responsive (must look great on iPhone)
+- Smooth animations on scroll
+- Clean card-based FAQ layout
+- Header uses gradient from #2D5A3D to #1F4332
+- CTA buttons use #E05A1E with hover state #F4A030
+- Rounded corners (12px) on all cards
+- Subtle box shadows on cards
+- No heavy libraries — fast loading
+
+PAGE STRUCTURE (in this exact order):
+
+1. HEADER SECTION
+- App icon: rounded square, dark green #1F4332 background, 
+  orange flame emoji or SVG flame icon (80x80px)
+- App name: "HabitFlow" bold, color #F0EAD6
+- Tagline: "We're here to help you succeed" color #F0EAD6 
+  lighter weight
+- Background: gradient from #2D5A3D to #1F4332
+
+2. CONTACT SUPPORT SECTION
+- Section title: "Contact Support" 
+- Description: "Having trouble? Our support team typically 
+  responds within 24 hours."
+- Big CTA button: "✉️ Email Us" in #E05A1E orange
+  linking to mailto:support@habitflow.app
+- Small text below button: "Average response time: under 24 hours"
+
+3. FAQ SECTION
+- Section title: "Frequently Asked Questions"
+- Accordion-style cards, expandable, smooth animation
+- + icon on right when closed, - icon when open
+- Card background: white with subtle shadow
+- Question text: bold #1A1A1A
+- Answer text: #555555
+
+FAQ CONTENT:
+
+Q: How do I cancel my subscription?
+A: Go to your iPhone Settings → Tap your Apple ID at the 
+top → Subscriptions → Find HabitFlow → Tap Cancel 
+Subscription. Your access continues until the end of 
+the current billing period.
+
+Q: How do I restore my purchases?
+A: Open HabitFlow → Go to Settings inside the app → 
+Tap "Restore Purchases". Make sure you are signed in 
+with the same Apple ID used for the original purchase.
+
+Q: I forgot my password. How do I reset it?
+A: On the login screen, tap "Forgot Password" and enter 
+your email address. You will receive a password reset 
+link within a few minutes. Check your spam folder if 
+you do not see it.
+
+Q: The app is crashing or not working properly.
+A: First try closing and fully restarting the app. If the 
+problem continues, uninstall HabitFlow and reinstall it 
+from the App Store. If the issue persists, email us at 
+support@habitflow.app with your device model and iOS version.
+
+Q: How do I delete my account and data?
+A: Email support@habitflow.app with the subject line 
+"Delete My Account". We will permanently delete your 
+account and all associated data within 48 hours.
+
+Q: Why was I charged after cancelling?
+A: Subscriptions are managed entirely by Apple. If you 
+believe you were charged incorrectly, visit 
+reportaproblem.apple.com or contact us and we will 
+do our best to assist you.
+
+Q: How do I track my habits?
+A: Open the app and tap the + button on the Home screen 
+to add a new habit. Set your frequency, reminder time, 
+and start tracking right away.
+
+4. PRIVACY POLICY SECTION
+- Centered section, light gray background #F9F9F9
+- Icon: 🔒
+- Title: "Your Privacy Matters"
+- Text: "We are committed to protecting your personal data."
+- Text link: "Read our Privacy Policy →" 
+  (href="#" placeholder, I will update the link later)
+
+5. FOOTER
+- Background: #1F4332
+- Text color: #F0EAD6
+- Line 1: "© 2025 HabitFlow. All rights reserved."
+- Line 2: "Available on the App Store"
+- Small links: Privacy Policy | Contact Us
+- All link colors: #F4A030
+
+TECHNICAL REQUIREMENTS:
+- Single page React app
+- Fully responsive for all screen sizes
+- Smooth accordion open/close animation (300ms ease)
+- Scroll-triggered fade-in animations on sections
+- No external dependencies except Google Fonts (Inter)
+- Fast loading, no heavy libraries
+- Must look professional enough for Apple App Review
