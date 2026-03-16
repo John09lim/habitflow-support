@@ -177,19 +177,29 @@ export default function App() {
         }}
       >
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <img
-            src="/app-icon.png"
-            alt="HabitFlow App Icon"
+          <div
             style={{
               width: "80px",
               height: "80px",
-              borderRadius: "18px",
-              display: "block",
+              borderRadius: "20px",
+              overflow: "hidden",
               margin: "0 auto 24px",
-              boxShadow: "0 4px 20px rgba(0,0,0,0.35)",
-              border: "none",
+              boxShadow: "0 6px 24px rgba(0,0,0,0.4)",
+              flexShrink: 0,
             }}
-          />
+          >
+            <img
+              src="/app-icon.png"
+              alt="HabitFlow App Icon"
+              style={{
+                width: "100%",
+                height: "100%",
+                objectFit: "cover",
+                display: "block",
+                border: "none",
+              }}
+            />
+          </div>
           <h1
             style={{
               fontFamily: "'Inter', sans-serif",
